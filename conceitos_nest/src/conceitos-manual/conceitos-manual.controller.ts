@@ -11,6 +11,7 @@ export class ConceitosManualController {
         return this.conceitosManualService.solucionaHome();
     }
 
+    
     @Get('exemploderota')
     Conceitos(): string {
         return 'Exemplo de rota';
