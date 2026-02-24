@@ -1,0 +1,23 @@
+@baseUrl = http://localhost:3000/
+
+### AppController 
+
+# @name AppController
+GET {{baseUrl}}
+
+
+### ConceitosManualController 
+
+# @name ConceitosManualController
+GET {{baseUrl}}conceitos-manual
+
+
+### Exemplo de rota
+
+# @name ExemploDeRota
+GET {{baseUrl}}conceitos-manual/exemploderota
+
+### ConceitosAutomaticoController
+# @name ConceitosAutomaticoController
+GET {{baseUrl}}conceitos-automatico
+
